@@ -56,3 +56,12 @@ The application is distributed as a closed-source binary.
 Watch the following video to learn how to use QE Band Structure Viewer:
 
 https://github.com/ashkanshekaari/Quantum-ESPRESSO-Band-Structure-Viewer/issues/1#issue-6967256389
+
+[![how_to_run.mp4](https://github.com/ashkanshekaari/Quantum-ESPRESSO-Band-Structure-Viewer/issues/1#issue-6967256389
+.svg)](https://github.com/ashkanshekaari/Quantum-ESPRESSO-Band-Structure-Viewer/issues/1#issue-6967256389
+)
+
+
+
+
+
