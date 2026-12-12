@@ -3,6 +3,8 @@ QE Band Structure Viewer is a standalone graphical application for visualizing e
 
 **A graphical application for electronic band structure visualization using Quantum ESPRESSO.**
 
+[![DOI](https://doi.org/10.5281/zenodo.25129017.svg)](https://doi.org/10.5281/zenodo.25129017)
+
 ### Overview
 
 QE Band Structure Viewer is a standalone graphical application designed to process Quantum ESPRESSO NSCF calculations and visualize electronic band structures.
