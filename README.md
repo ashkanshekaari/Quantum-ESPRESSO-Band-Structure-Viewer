@@ -44,8 +44,8 @@ Download the executable from the Releases section.
 On Linux, make the downloaded file executable:
 
 ```bash
-chmod +x QE_Band_Structure_Viewer
-./QE_Band_Structure_Viewer
+chmod +x QE-Band-Structure-Viewer
+./QE-Band-Structure-Viewer
 ```
 
 Alternatively, right-click the executable file and select `Execute`.
