@@ -28,7 +28,7 @@ QE Band Structure Viewer is a standalone graphical application designed to proce
 - Linux x86_64
 
 
-## Input Data
+### Input Data
 
 The application accepts `nscf.in` and `nscf.out` files of Quantum ESPRESSO as input.
 
@@ -50,7 +50,7 @@ chmod +x QE_Band_Structure_Viewer
 
 Alternatively, right-click the executable file and select `Execute`.
 
-## Output
+### Output
 
 The application automatically generates a two-column numerical data file named `bands.dat`.
 
@@ -69,7 +69,7 @@ ORCID: https://orcid.org/0000-0002-7434-467X
 
 CC BY-ND 4.0
 
-## Video Tutorial
+### Video Tutorial
 
 Watch the following video to learn how to use QE Band Structure Viewer:
 
