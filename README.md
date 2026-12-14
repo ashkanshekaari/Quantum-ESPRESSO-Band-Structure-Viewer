@@ -1,4 +1,4 @@
-# Quantum-ESPRESSO-Band-Structure-Viewer
+# Quantum ESPRESSO Band-Structure Viewer
 QE Band Structure Viewer is a standalone graphical application for visualizing electronic band structures calculated using Quantum ESPRESSO. The application provides an intuitive graphical interface for processing NSCF input and output files and generating electronic band structure plots.
 
 **A graphical application for electronic band structure visualization using Quantum ESPRESSO.**
