@@ -44,11 +44,11 @@ Download the executable from the Releases section.
 On Linux, make the downloaded file executable:
 
 ```bash
-chmod +x QE-Band-Structure-Viewer
-./QE-Band-Structure-Viewer
+chmod +x QEBSV.x
+./QEBSV.x
 ```
 
-Alternatively, right-click the executable file and select `Execute`.
+Alternatively, right-click the executable file `QEBSV.x` and select `Execute`.
 
 ### Output
 
@@ -73,5 +73,5 @@ CC BY-ND 4.0
 
 Watch the following video to learn how to use QE Band Structure Viewer:
 
-[how_to_run.mp4](https://github.com/ashkanshekaari/Quantum-ESPRESSO-Band-Structure-Viewer/issues/1#issue-6967256389)
+[how_to_run.mp4](https://github.com/ashkanshekaari/Quantum-ESPRESSO-Band-Structure-Viewer/issues/2#issue-7216515059)
 
